@@ -37,7 +37,7 @@ export function saveStoredBlessing(blessing: Blessing): void {
 
 /**
  * 祝福卡：点眼睛图标打开。
- * 对标参考站的「送礼人 + 留言」卡片，收件人打开链接时先看到这张卡。
+ * 卡片包含送礼人、被祝福人和留言，收件人打开链接时先看到它。
  */
 export function BlessingCard() {
   const open = useScene(state => state.blessingOpen);
