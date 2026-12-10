@@ -4,7 +4,7 @@ import * as THREE from 'three';
 import { mulberry32 } from '../lib/random';
 import { PALETTE } from '../lib/motion';
 
-/** 星星数：参考站用 1000 颗，尺寸按 rand^4 分布 —— 少数大星、多数小星 */
+/** 星星数：1000 颗，尺寸按 rand^4 分布 —— 少数大星、多数小星 */
 const STAR_COUNT = 1000;
 
 const SNOW_VERT = /* glsl */ `
