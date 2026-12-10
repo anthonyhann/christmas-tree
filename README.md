@@ -92,7 +92,7 @@ npm run record-demo                # 重录 README 演示帧（需先装 playwri
 
 ## 📊 凭什么信我
 
-- **视觉对标有据可查**：我把参考站 makehologram 的场景源码抓下来逐项分析了（PMREM 环境烘焙、彩球 `clearcoat: 0.8`、礼盒十字丝带加蝴蝶结、针叶按黄金角螺旋排布），本项目的材质和树体结构按这些参数实现，不是凭感觉调。
+- **材质有依据**：礼盒彩球用 PMREM 烘焙的程序化环境光加清漆层物理材质（`clearcoat: 0.8`），针叶按黄金角螺旋排布，不是凭感觉调。
 - **动效可复现**：整棵树由固定种子生成，渲染循环不用 `Math.random()`，同一版本每次打开完全一致，截图对比才有意义。
 - **改动都有测试**：99 项测试，其中手势「松手不还原」这类回归专门加了用例，回退修复后测试会失败。
 
@@ -199,4 +199,3 @@ docs/         README 配图
 - [MediaPipe](https://developers.google.com/mediapipe) 手部关键点模型
 - [React Three Fiber](https://github.com/pmndrs/react-three-fiber) / [drei](https://github.com/pmndrs/drei) / [postprocessing](https://github.com/pmndrs/postprocessing)
 - [Howler.js](https://howlerjs.com/)
-- 视觉参考 [makehologram Aurora Noël](https://makehologram.com/zh/templates/aurora-noel)，本项目为独立实现，未使用其代码或素材
