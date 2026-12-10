@@ -1,0 +1,23 @@
+name: 功能建议
+description: 想加一个新效果、新交互或新主题
+labels: [enhancement]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: 你想加什么
+      placeholder: 希望树顶能换成自定义文字
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: 为什么需要它
+      description: 说明使用场景，比如送礼物时想表达什么
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: 你有实现思路吗
+      description: 选填。有思路会更快落地
