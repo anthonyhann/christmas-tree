@@ -1,0 +1,37 @@
+name: Bug 反馈
+description: 页面打不开、渲染异常、交互不对
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: 发生了什么
+      placeholder: 我点了「散开」，但树没有反应
+    validations:
+      required: true
+  - type: textarea
+    id: expect
+    attributes:
+      label: 预期应该怎样
+    validations:
+      required: true
+  - type: input
+    id: env
+    attributes:
+      label: 浏览器与设备
+      placeholder: Chrome 131 / macOS 15 / iPhone 15
+    validations:
+      required: true
+  - type: textarea
+    id: console
+    attributes:
+      label: 控制台报错
+      description: 打开开发者工具的 Console 面板，把报错贴上来
+      render: shell
+  - type: checkboxes
+    id: check
+    attributes:
+      label: 确认
+      options:
+        - label: 我已搜索过现有 issue
+          required: true
