@@ -1,0 +1,6 @@
+node_modules
+dist
+.DS_Store
+*.local
+public/mediapipe/hand_landmarker.task.part
+.playwright-mcp
