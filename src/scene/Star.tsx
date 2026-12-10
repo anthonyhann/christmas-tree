@@ -8,7 +8,7 @@ type Props = { position: [number, number, number] };
 const WARM = '#ffc46b';
 const ICY = '#cfe6ff';
 
-/** 五角星：ExtrudeGeometry 做出参考图那种大而亮、有厚度的星顶 */
+/** 五角星：ExtrudeGeometry 做出大而亮、有厚度的星顶 */
 export function Star({ position }: Props) {
   const starStyle = useScene(state => state.decor.starStyle);
   const ref = useRef<THREE.Group>(null);
