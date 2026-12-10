@@ -31,7 +31,7 @@ function radiusAt(h: number): number {
   return radius * cone * tier;
 }
 
-/** 灯串：贴着树面螺旋上升，参考图里是一条清晰的发光丝带 */
+/** 灯串：贴着树面螺旋上升，形成一条清晰的发光丝带 */
 function garlandPoint(t: number, radiusScale: number): [number, number, number] {
   const { height, radius } = MOTION.tree;
   const h = 0.03 + t * 0.9;
